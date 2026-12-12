@@ -1,0 +1,5 @@
+*.bat text eol=crlf
+*.exe binary
+*.js text eol=lf
+*.mjs text eol=lf
+*.md text eol=lf
